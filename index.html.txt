@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - Site Moderne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">Site<span>Moderne</span></h1>
+        <nav>
+            <a href="index.html" class="active">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero-modern">
+    <h2>Un site moderne et élégant</h2>
+    <p>Design épuré, couleurs tendances, structure professionnelle.</p>
+    <a class="btn-primary" href="apropos.html">Découvrir</a>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <h3>? Rapide</h3>
+        <p>Un site léger, fluide et facile à personnaliser.</p>
+    </div>
+
+    <div class="feature">
+        <h3>?? Élégant</h3>
+        <p>Un design moderne et propre pour mettre en valeur votre contenu.</p>
+    </div>
+
+    <div class="feature">
+        <h3>?? Responsive</h3>
+        <p>Compatible mobile, tablette et PC.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 - Site Moderne</p>
+</footer>
+
+</body>
+</html>

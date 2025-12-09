@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Site Moderne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">Site<span>Moderne</span></h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="contenu">
+    <h2>Contactez-nous</h2>
+
+    <form class="form-modern">
+        <label>Nom</label>
+        <input type="text" placeholder="Votre nom">
+
+        <label>Email</label>
+        <input type="email" placeholder="Votre email">
+
+        <label>Message</label>
+        <textarea placeholder="Votre message"></textarea>
+
+        <button type="submit" class="btn-primary">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 - Site Moderne</p>
+</footer>
+
+</body>
+</html>

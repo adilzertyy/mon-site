@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos - Site Moderne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">Site<span>Moderne</span></h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html" class="active">À propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="contenu">
+    <h2>Notre histoire</h2>
+    <p>Bienvenue sur la page à propos. Ce site moderne est conçu pour être clair, professionnel et esthétique.</p>
+
+    <h3>Notre vision</h3>
+    <p>Créer des sites modernes accessibles à tous, personnalisables et stylés.</p>
+</section>
+
+<footer>
+    <p>© 2025 - Site Moderne</p>
+</footer>
+
+</body>
+</html>
